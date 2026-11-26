@@ -1,5 +1,7 @@
 # KI-basierte Optimierung der Getreidequalität durch moderne Sensortechnologien
 
+**Webseite mit Prototyp zum Ausprobieren:** https://tbayrem.github.io/ki-sensorik-getreidequalitaet/
+
 Studienarbeit im Modul *Angewandte Konzepte der Künstlichen Intelligenz* (M.Sc. Wirtschaftsinformatik, Hochschule Worms, SoSe 2025), erstellt im Team zu zweit unter Betreuung von Prof. Dr. Oliver Gloger. Bearbeitungszeitraum: 04.2025 bis 07.2025.
 
 ## Fragestellung
